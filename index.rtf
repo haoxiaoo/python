@@ -1,0 +1,282 @@
+{\rtf1\ansi\ansicpg950\cocoartf2761
+\cocoatextscaling0\cocoaplatform0{\fonttbl\f0\fswiss\fcharset0 Helvetica;}
+{\colortbl;\red255\green255\blue255;}
+{\*\expandedcolortbl;;}
+\paperw11900\paperh16840\margl1440\margr1440\vieww25400\viewh13240\viewkind0
+\pard\tx566\tx1133\tx1700\tx2267\tx2834\tx3401\tx3968\tx4535\tx5102\tx5669\tx6236\tx6803\pardirnatural\partightenfactor0
+
+\f0\fs24 \cf0 <!DOCTYPE html>\
+<html lang="zh-TW">\
+<head>\
+    <meta charset="UTF-8">\
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">\
+    <title>\uc0\u26234 \u24935 \u35712 \u26360 \u26178 \u38291 \u20998 \u37197 \u31995 \u32113 </title>\
+    <style>\
+        /* CSS \uc0\u27171 \u24335 \u38283 \u22987  */\
+        body \{\
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;\
+            margin: 0;\
+            padding: 20px;\
+            background-color: #f4f7f6;\
+            color: #333;\
+        \}\
+\
+        .container \{\
+            max-width: 900px;\
+            margin: 0 auto;\
+            background-color: #fff;\
+            padding: 30px;\
+            border-radius: 10px;\
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);\
+        \}\
+\
+        h1 \{\
+            color: #2c3e50;\
+            border-bottom: 3px solid #3498db;\
+            padding-bottom: 10px;\
+            text-align: center;\
+        \}\
+\
+        /* \uc0\u36664 \u20837 \u34920 \u26684 \u27171 \u24335  */\
+        table \{\
+            width: 100%;\
+            border-collapse: collapse;\
+            margin-bottom: 20px;\
+        \}\
+\
+        th, td \{\
+            padding: 12px;\
+            text-align: left;\
+            border-bottom: 1px solid #ddd;\
+        \}\
+\
+        th \{\
+            background-color: #ecf0f1;\
+            color: #2c3e50;\
+        \}\
+\
+        tr:hover \{\
+            background-color: #f5f5f5;\
+        \}\
+\
+        input[type="text"], input[type="number"], select \{\
+            width: 100%;\
+            padding: 8px;\
+            box-sizing: border-box;\
+            border: 1px solid #ccc;\
+            border-radius: 4px;\
+        \}\
+\
+        /* \uc0\u25353 \u37397 \u27171 \u24335  */\
+        button \{\
+            display: block;\
+            width: 100%;\
+            padding: 15px;\
+            background-color: #3498db;\
+            color: white;\
+            border: none;\
+            border-radius: 5px;\
+            font-size: 1.1em;\
+            cursor: pointer;\
+            transition: background-color 0.3s;\
+        \}\
+\
+        button:hover \{\
+            background-color: #2980b9;\
+        \}\
+\
+        /* \uc0\u32080 \u26524 \u21312 \u22602 \u27171 \u24335  */\
+        #result \{\
+            margin-top: 30px;\
+            padding: 20px;\
+            border: 1px dashed #3498db;\
+            border-radius: 8px;\
+            background-color: #eaf6ff;\
+            min-height: 50px;\
+        \}\
+\
+        #result h2 \{\
+            color: #2c3e50;\
+            margin-top: 0;\
+        \}\
+\
+        /* \uc0\u32080 \u26524 \u34920 \u26684  */\
+        #result table \{\
+            margin-top: 15px;\
+        \}\
+\
+        .highlight \{\
+            font-weight: bold;\
+            color: #e74c3c;\
+        \}\
+        /* CSS \uc0\u27171 \u24335 \u32080 \u26463  */\
+    </style>\
+</head>\
+<body>\
+\
+<div class="container">\
+    <h1>\uc0\u55357 \u56538  \u26234 \u24935 \u35712 \u26360 \u26178 \u38291 \u20998 \u37197 \u31995 \u32113 </h1>\
+    <p>\uc0\u35531 \u36664 \u20837 \u27599 \u38272 \u31185 \u30446 \u30340 \u36039 \u35338 \u65292 \u31995 \u32113 \u23559 \u28858 \u24744 \u35336 \u31639 \u20986 \u24314 \u35696 \u30340 \u35712 \u26360 \u26178 \u38291 \u30334 \u20998 \u27604 \u12290 </p>\
+\
+    <table>\
+        <thead>\
+            <tr>\
+                <th>\uc0\u31185 \u30446 \u21517 \u31281 </th>\
+                <th>\uc0\u23416 \u20998 \u27402 \u37325  (1-4)</th>\
+                <th>\uc0\u21097 \u39192 \u22825 \u25976 </th>\
+                <th>\uc0\u35506 \u31243 \u39006 \u22411 </th>\
+            </tr>\
+        </thead>\
+        <tbody id="subjectInput">\
+            <tr>\
+                <td><input type="text" value="\uc0\u39640 \u31561 \u24494 \u31309 \u20998 " data-key="name"></td>\
+                <td><input type="number" value="3" min="1" max="4" data-key="credits"></td>\
+                <td><input type="number" value="10" min="1" data-key="days_left"></td>\
+                <td>\
+                    <select data-key="type">\
+                        <option value="3">\uc0\u24517 \u20462 </option>\
+                        <option value="2">\uc0\u36984 \u20462 </option>\
+                        <option value="1">\uc0\u36890 \u35672 </option>\
+                    </select>\
+                </td>\
+            </tr>\
+            <tr>\
+                <td><input type="text" value="\uc0\u35336 \u31639 \u27231 \u27010 \u35542 " data-key="name"></td>\
+                <td><input type="number" value="2" min="1" max="4" data-key="credits"></td>\
+                <td><input type="number" value="5" min="1" data-key="days_left"></td>\
+                <td>\
+                    <select data-key="type">\
+                        <option value="3">\uc0\u24517 \u20462 </option>\
+                        <option value="2" selected>\uc0\u36984 \u20462 </option>\
+                        <option value="1">\uc0\u36890 \u35672 </option>\
+                    </select>\
+                </td>\
+            </tr>\
+             <tr>\
+                <td><input type="text" value="\uc0\u39636 \u32946 " data-key="name"></td>\
+                <td><input type="number" value="1" min="1" max="4" data-key="credits"></td>\
+                <td><input type="number" value="15" min="1" data-key="days_left"></td>\
+                <td>\
+                    <select data-key="type">\
+                        <option value="3">\uc0\u24517 \u20462 </option>\
+                        <option value="2">\uc0\u36984 \u20462 </option>\
+                        <option value="1" selected>\uc0\u36890 \u35672 </option>\
+                    </select>\
+                </td>\
+            </tr>\
+        </tbody>\
+    </table>\
+\
+    <button onclick="calculateStudyTime()">\uc0\u35336 \u31639 \u24314 \u35696 \u35712 \u26360 \u26178 \u38291 </button>\
+\
+    <div id="result">\
+        <h2>\uc0\u55357 \u56522  \u35336 \u31639 \u32080 \u26524 \u33287 \u24314 \u35696 </h2>\
+        <p>\uc0\u40670 \u25802 \u19978 \u26041 \u25353 \u37397 \u65292 \u21363 \u21487 \u39023 \u31034 \u21508 \u31185 \u30446 \u30340 \u20778 \u20808 \u38918 \u24207 \u21644 \u24314 \u35696 \u26178 \u38291 \u20998 \u37197 \u12290 </p>\
+    </div>\
+</div>\
+\
+<script>\
+    /* JavaScript \uc0\u37007 \u36655 \u38283 \u22987  - \u36889 \u26159 \u24744 \u30340  Python \u26680 \u24515 \u65281  */\
+\
+    /**\
+     * @brief \uc0\u22519 \u34892 \u21152 \u27402 \u20998 \u25976 \u30340 \u35336 \u31639 \u65292 \u20006 \u39023 \u31034 \u32080 \u26524 \u12290 \
+     *\
+     * \uc0\u36889 \u20491 \u20989 \u25976 \u27169 \u25836 \u20102  Python \u20013 \u35712 \u21462 \u36039 \u26009 \u12289 \u35336 \u31639 \u20998 \u25976 \u21644 \u25490 \u24207 \u30340 \u36942 \u31243 \u12290 \
+     * \uc0\u23427 \u26159 \u20351 \u29992  JavaScript \u20358 \u36948 \u25104 \u21069 \u31471 \u20114 \u21205 \u65292 \u20294 \u26680 \u24515 \u37007 \u36655 \u23436 \u20840 \u35079 \u35069 \u24744 \u30340  Python \u35373 \u35336 \u12290 \
+     */\
+    function calculateStudyTime() \{\
+        const subjectInput = document.getElementById('subjectInput');\
+        let subjects = [];\
+        let totalScore = 0;\
+\
+        // 1. \uc0\u23559 \u25991 \u23383 \u33287 \u25976 \u20540 \u36664 \u20837 \u36681 \u25563 \u28858 \u21487 \u36939 \u31639 \u30340 \u36039 \u26009 \u32080 \u27083  (\u27169 \u25836  for \u36852 \u22280 \u35712 \u21462 )\
+        const rows = subjectInput.querySelectorAll('tr');\
+\
+        rows.forEach(row => \{\
+            const name = row.querySelector('[data-key="name"]').value;\
+            const credits = parseFloat(row.querySelector('[data-key="credits"]').value) || 0;\
+            const days_left = parseFloat(row.querySelector('[data-key="days_left"]').value) || 1; // \uc0\u33267 \u23569 \u28858  1\
+            const type_weight = parseFloat(row.querySelector('[data-key="type"]').value) || 1; // \uc0\u24517 \u20462 (3), \u36984 \u20462 (2), \u36890 \u35672 (1)\
+\
+            if (name) \{ // \uc0\u30906 \u20445 \u26377 \u36664 \u20837 \u31185 \u30446 \u21517 \u31281 \
+                // 2. \uc0\u35373 \u35336 \u21512 \u29702 \u30340 \u21152 \u27402 \u37007 \u36655 \u20197 \u21453 \u26144 \u19981 \u21516 \u35722 \u25976 \u30340 \u37325 \u35201 \u24615  (\u26680 \u24515 \u20844 \u24335 )\
+                // score = (credits * 0.5) + (1/days_left * 0.3) + (type_weight * 0.2)\
+                const score = (credits * 0.5) + (1 / days_left * 0.3) + (type_weight * 0.2);\
+\
+                subjects.push(\{\
+                    name: name,\
+                    score: score,\
+                    credits: credits,\
+                    days_left: days_left,\
+                    type_weight: type_weight\
+                \});\
+                totalScore += score;\
+            \}\
+        \});\
+\
+        // \uc0\u22914 \u26524 \u27794 \u26377 \u31185 \u30446 \u65292 \u21063 \u20572 \u27490 \u35336 \u31639 \
+        if (subjects.length === 0 || totalScore === 0) \{\
+            document.getElementById('result').innerHTML = '<h2>\uc0\u55357 \u56522  \u35336 \u31639 \u32080 \u26524 \u33287 \u24314 \u35696 </h2><p class="highlight">\u35531 \u36664 \u20837 \u33267 \u23569 \u19968 \u20491 \u31185 \u30446 \u36039 \u35338 \u65281 </p>';\
+            return;\
+        \}\
+\
+        // \uc0\u36914 \u34892  \u25490 \u24207  (sorting) - \u20381 \u20998 \u25976 \u30001 \u39640 \u21040 \u20302 \u25490 \u24207 \
+        subjects.sort((a, b) => b.score - a.score);\
+\
+        // 3. \uc0\u20197 \u28165 \u26224 \u30340 \u26041 \u24335 \u21576 \u29694 \u32080 \u26524  (\u34920 \u26684 \u36664 \u20986 )\
+        let resultHtml = `\
+            <h2>\uc0\u9989  \u24314 \u35696 \u35712 \u26360 \u26178 \u38291 \u20998 \u37197 </h2>\
+            <p><strong>\uc0\u32317 \u37325 \u35201 \u24615 \u20998 \u25976 :</strong> $\{totalScore.toFixed(2)\}</p>\
+            <table>\
+                <thead>\
+                    <tr>\
+                        <th>\uc0\u20778 \u20808 \u32026 </th>\
+                        <th>\uc0\u31185 \u30446 \u21517 \u31281 </th>\
+                        <th>\uc0\u21152 \u27402 \u20998 \u25976  (\u36234 \u39640 \u36234 \u20778 \u20808 )</th>\
+                        <th>\uc0\u24314 \u35696 \u26178 \u38291 \u30334 \u20998 \u27604 </th>\
+                    </tr>\
+                </thead>\
+                <tbody>\
+        `;\
+\
+        subjects.forEach((subject, index) => \{\
+            // \uc0\u30334 \u20998 \u27604 \u25563 \u31639  (percentage conversion)\
+            const percentage = (subject.score / totalScore) * 100;\
+            \
+            // \uc0\u27161 \u35352 \u31532 \u19968 \u20778 \u20808 \u31185 \u30446 \
+            const priorityClass = index === 0 ? 'highlight' : '';\
+\
+            resultHtml += `\
+                <tr class="$\{priorityClass\}">\
+                    <td>$\{index + 1\}</td>\
+                    <td><strong>$\{subject.name\}</strong></td>\
+                    <td>$\{subject.score.toFixed(2)\}</td>\
+                    <td>$\{percentage.toFixed(1)\}%</td>\
+                </tr>\
+            `;\
+        \});\
+\
+        resultHtml += '</tbody></table>';\
+        \
+        // \uc0\u39023 \u31034 \u20844 \u24335 \u35498 \u26126 \
+        resultHtml += `\
+            <h3>\uc0\u55357 \u56534  \u20844 \u24335 \u35498 \u26126 </h3>\
+            <p>\uc0\u21508 \u31185 \u30340 \u37325 \u35201 \u24615 \u20998 \u25976 \u26159 \u36879 \u36942 \u20197 \u19979 \u21152 \u27402 \u20844 \u24335 \u35336 \u31639 \u24471 \u20986 \u65306 </p>\
+            <p style="font-family: monospace; background-color: #eee; padding: 10px; border-radius: 5px;">\
+                Score = (\uc0\u23416 \u20998 \u27402 \u37325  $\\\\times 0.5$) + (1 / \u21097 \u39192 \u22825 \u25976  $\\\\times 0.3$) + (\u35506 \u31243 \u39006 \u22411 \u27402 \u37325  $\\\\times 0.2$)\
+            </p>\
+            <ul>\
+                <li><strong>\uc0\u23416 \u20998 \u27402 \u37325 :</strong> \u36234 \u39640 \u65292 \u37325 \u35201 \u24615 \u36234 \u39640  (\u27402 \u37325  50%)</li>\
+                <li><strong>\uc0\u21097 \u39192 \u22825 \u25976 :</strong> \u36234 \u23569 \u65292 \u37325 \u35201 \u24615 \u36234 \u39640  (\u27402 \u37325  30%\u65292 \u20351 \u29992 \u20498 \u25976  $1/days\\\\_left$)</li>\
+                <li><strong>\uc0\u35506 \u31243 \u39006 \u22411 :</strong> \u24517 \u20462 (3), \u36984 \u20462 (2), \u36890 \u35672 (1) (\u27402 \u37325  20%)</li>\
+            </ul>\
+        `;\
+\
+        document.getElementById('result').innerHTML = resultHtml;\
+    \}\
+\
+    /* JavaScript \uc0\u37007 \u36655 \u32080 \u26463  */\
+</script>\
+\
+</body>\
+</html>}
